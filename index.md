@@ -2,41 +2,33 @@
 layout: default
 ---
 
-## Project Overview
+## LandscapingPro for CIS 641
 
-LandscapingPro is a web application I am developing for a landscaping
-company. It will help customers explore services, submit quote requests,
-and view appointment information.
+Mohamed Rayene Sassi · Individual term project
 
-The business owner will use a private dashboard to review requests,
-prepare prices, and manage appointments. The goal is to keep customer
-information and service requests organized in one place.
+LandscapingPro helps a landscaping business turn a customer's request into a scheduled visit. Customers choose a service, describe the property, and suggest a time. The owner reviews the request and sends a price. Customers can accept or decline in their dashboard. Once a customer accepts, the owner books the visit and later marks the job complete.
 
-## Main Features
+## Run the final application
 
-- Browse landscaping services.
-- Submit quote requests with property and project details.
-- Review and respond to quotes.
-- View scheduled appointments.
-- Manage services, customers, quotes, and jobs.
+The project uses C#, ASP.NET Core MVC with Razor views, and Entity Framework Core with SQLite. The public catalog also has a read-only JSON endpoint. The application runs locally with the .NET 10 SDK. The installation guide includes the demo owner login and a two-browser walkthrough.
 
-## Planned Technologies
+- [Installation and demo instructions](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/README.md)
+- [MVC application source](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/tree/main/src/LandscapingPro)
 
-- React
-- ASP.NET Core Web API and C#
-- Entity Framework Core
-- SQL Server
+## Final requirements and design
 
-## Project Documentation
+The final SRS covers the delivered features, quality requirements, adoption plan, and traceability. The diagrams show how the customer and owner see the same request at different stages.
 
-- [Software Requirements Specification](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/docs/software_requirements_specification.md)
-- [Documentation Folder](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/tree/main/docs)
-- [Artifacts Folder](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/tree/main/artifacts)
+- [Final Software Requirements Specification](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/docs/software_requirements_specification_final.md)
+- [Customer and owner use cases](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/artifacts/use-cases.webp)
+- [Customer quote activity](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/artifacts/customer-activity.png)
+- [Owner fulfillment activity](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/artifacts/owner-activity.png)
+- [Class overview, contracts, and completed-visit object diagram](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/artifacts/LandscapingPro_Class_Diagrams.pdf)
+- [Detailed class diagrams and worked object examples](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/artifacts/LandscapingPro_HW5.pdf)
 
-## Developer
+## Earlier coursework
 
-Mohamed Rayene Sassi
-
-This is an individual CIS 641 project approved by the professor.
-
-[Personal Portfolio](https://sassimohamedrayene.github.io/SassiMohamedRayene/)
+- [Original proposal](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/docs/proposal-template.md)
+- [Project description](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/docs/project-description.pdf)
+- [Midterm Software Requirements Specification](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/docs/software_requirements_specification.md)
+- [Personal portfolio](https://sassimohamedrayene.github.io/SassiMohamedRayene/)
