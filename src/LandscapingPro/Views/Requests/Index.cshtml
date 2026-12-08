@@ -1,0 +1,15 @@
+@model List<ServiceRequest>
+@{ ViewData["Title"] = "My requests"; }
+<div class="row heading"><h1>My requests</h1><a class="button" asp-controller="Home" asp-action="Index" asp-fragment="services">Browse services</a></div>
+@if (Model.Count == 0) { <p class="panel">Your requests and appointments will appear here after you request a quote.</p> }
+@foreach (var item in Model)
+{
+    <article class="panel"><partial name="_Request" model="item" />
+    @if (item.Status == RequestStatus.Quoted)
+    {
+        <form asp-action="Respond" asp-route-id="@item.Id" method="post" class="actions">
+        <button name="decision" value="accept">Accept quote</button><button class="secondary" name="decision" value="decline">Decline quote</button>
+        </form>
+    }
+    </article>
+}

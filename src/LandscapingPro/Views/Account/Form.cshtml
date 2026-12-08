@@ -1,0 +1,17 @@
+@model AccountForm
+@{
+    var register = ViewContext.RouteData.Values["action"]?.ToString()?.ToLowerInvariant() == "register";
+    var title = register ? "Create an account" : "Sign in";
+    var returnUrl = Context.Request.Query["returnUrl"].ToString();
+    ViewData["Title"] = title;
+}
+<section class="panel narrow"><h1>@title</h1>
+<form asp-action="@(register ? "Register" : "Login")" asp-route-returnUrl="@returnUrl" method="post" class="stack">
+    <div asp-validation-summary="All"></div>
+    <label asp-for="Email"></label><input asp-for="Email" autocomplete="email" required>
+    <label asp-for="Password"></label><input asp-for="Password" autocomplete="@(register ? "new-password" : "current-password")" required minlength="8">
+    @if (register) { <small>Use at least 8 characters.</small> }
+    <button>@title</button>
+</form>
+<p><a asp-action="@(register ? "Login" : "Register")" asp-route-returnUrl="@returnUrl">@(register ? "Already registered? Sign in" : "New customer? Create an account")</a></p>
+</section>

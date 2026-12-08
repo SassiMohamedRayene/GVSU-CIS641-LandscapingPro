@@ -1,0 +1,23 @@
+@model List<Service>
+@{ ViewData["Title"] = "Garden & lawn care"; }
+<section class="hero">
+    <div class="hero-copy"><h1>Care for your little patch of green.</h1>
+    <p>Lawn mowing, garden maintenance, and seasonal cleanups. Tell us what your yard needs and get a personal quote.</p>
+    <a class="button pale" href="#services">Explore services ↓</a></div>
+    <img src="~/images/lawn.jpg" alt="Freshly mown green lawn in a landscaped garden">
+</section>
+<section id="services"><h2>Our services</h2>
+<div class="grid">
+@foreach (var service in Model)
+{
+    <article class="card"><div class="price">From @service.StartingPrice.ToString("C2")</div>
+    <h3>@service.Name</h3><p>@service.Description</p>
+    @if (!User.IsInRole("Admin"))
+    {
+        <a class="action" asp-controller="Requests" asp-action="Create" asp-route-serviceId="@service.Id">Request a quote →</a>
+    }
+    </article>
+}
+</div>
+@if (Model.Count == 0) { <p>There are currently no services available.</p> }
+</section>

@@ -1,0 +1,15 @@
+@model ServiceRequest
+<div class="row"><span class="price">Request #@Model.Id</span><span class="status">@Model.Status</span></div>
+<h2>@Model.Service.Name</h2>
+<dl>
+@if (User.IsInRole("Admin")) { <dt>Customer</dt><dd>@Model.Customer.Email</dd> }
+<dt>Property</dt><dd>@Model.Address</dd>
+<dt>Project</dt><dd>@Model.Details</dd>
+<dt>Preferred time</dt><dd>@Model.PreferredAt.ToString("MMM d, yyyy · h:mm tt")</dd>
+@if (Model.QuotePrice.HasValue) { <dt>Quote</dt><dd>@Model.QuotePrice.Value.ToString("C2")</dd> }
+@if (!string.IsNullOrWhiteSpace(Model.QuoteNotes)) { <dt>Quote notes</dt><dd>@Model.QuoteNotes</dd> }
+@if (Model.AppointmentAt.HasValue)
+{
+    <dt>Appointment</dt><dd>@Model.AppointmentAt.Value.ToString("MMM d, yyyy · h:mm tt") (@Model.DurationMinutes minutes)</dd>
+}
+</dl>

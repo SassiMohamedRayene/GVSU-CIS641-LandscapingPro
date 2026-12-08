@@ -1,0 +1,12 @@
+@model RequestForm
+@{ ViewData["Title"] = "Request a quote"; }
+<section class="panel narrow">
+<h1>Request a quote</h1><p>@ViewBag.ServiceName</p>
+<form asp-action="Create" method="post" class="stack">
+    <div asp-validation-summary="All"></div><input type="hidden" asp-for="ServiceId">
+    <label asp-for="Address"></label><input asp-for="Address" autocomplete="street-address" required>
+    <label asp-for="Details"></label><textarea asp-for="Details" rows="4" required></textarea>
+    <label asp-for="PreferredAt"></label><input asp-for="PreferredAt" type="datetime-local" required>
+    <small>The owner will confirm an appointment after you accept the quote.</small>
+    <button>Submit request</button>
+</form></section>

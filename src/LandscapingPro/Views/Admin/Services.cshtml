@@ -1,0 +1,12 @@
+@model List<Service>
+@{ ViewData["Title"] = "Manage services"; }
+<div class="row heading"><h1>Manage services</h1><a class="button" asp-action="EditService">Add service</a></div>
+<div class="grid">
+@foreach (var service in Model)
+{
+    <article class="card"><div class="row"><span class="price">From @service.StartingPrice.ToString("C2")</span>
+    <span class="status">@(service.Active ? "Active" : "Hidden")</span></div>
+    <h2>@service.Name</h2><p>@service.Description</p>
+    <a asp-action="EditService" asp-route-id="@service.Id">Edit service</a></article>
+}
+</div>
