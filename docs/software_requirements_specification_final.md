@@ -129,10 +129,9 @@ TBD identifies a missing diagram link. These requirements can be checked directl
 
 | Artifact | Purpose |
 | --- | --- |
-| [Original proposal](proposal-template.md) and [project description](project-description.pdf) | Original business need, intended users, and proposed scope |
+| [Original proposal](proposal-template.md) | Original business need, intended users, and proposed scope |
 | [Midterm SRS](software_requirements_specification.md) | Earlier functional and non-functional requirements |
 | [Use case diagram](../artifacts/use-cases.webp) | Customer and owner responsibilities |
 | [Customer activity](../artifacts/customer-activity.png) and [owner activity](../artifacts/owner-activity.png) | Decisions and steps in the service workflow |
 | [Class diagram and completed visit](../artifacts/LandscapingPro_Class_Diagrams.pdf) | Domain relationships, method contracts, and sample objects |
-| [Detailed class and object diagrams](../artifacts/LandscapingPro_HW5.pdf) | Request intake and fulfillment models with worked examples |
 | [Application source](../src/LandscapingPro/) and [installation guide](../README.md) | Implementation and steps for reproducing the workflow |
