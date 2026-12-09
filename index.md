@@ -24,7 +24,6 @@ The final SRS covers the delivered features, quality requirements, adoption plan
 - [Customer quote activity](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/artifacts/customer-activity.png)
 - [Owner fulfillment activity](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/artifacts/owner-activity.png)
 - [Class overview, contracts, and completed-visit object diagram](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/artifacts/LandscapingPro_Class_Diagrams.pdf)
-- [Detailed class diagrams and worked object examples](https://github.com/SassiMohamedRayene/GVSU-CIS641-LandscapingPro/blob/main/artifacts/LandscapingPro_HW5.pdf)
 
 ## Earlier coursework
 
