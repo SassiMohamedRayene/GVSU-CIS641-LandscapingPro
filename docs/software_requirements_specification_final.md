@@ -91,7 +91,7 @@ Source: [Customer and administrator use cases](../artifacts/use-cases.webp).
 
 ## Class Diagram Traceability
 
-Sources: [class overview, contracts, and completed-visit object diagram](../artifacts/LandscapingPro_Class_Diagrams.pdf) and [detailed intake and fulfillment diagrams, contracts, and object examples](../artifacts/LandscapingPro_HW5.pdf).
+Sources: [class overview, contracts, and completed-visit object diagram](../artifacts/LandscapingPro_Class_Diagrams.pdf).
 
 | Artifact name | Representation in the final application | Requirement IDs |
 | --- | --- | --- |
